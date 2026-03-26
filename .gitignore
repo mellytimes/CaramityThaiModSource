@@ -1,0 +1,25 @@
+# Build results
+bin/
+obj/
+
+# IDE settings
+.vs/
+.vscode/
+*.sln.iml
+*.suo
+*.user
+*.userprefs
+
+# NuGet
+*.nupkg
+*.snupkg
+
+# Build artifacts
+*.dll
+*.exe
+*.pdb
+*.cache
+
+# OS
+.DS_Store
+Thumbs.db
