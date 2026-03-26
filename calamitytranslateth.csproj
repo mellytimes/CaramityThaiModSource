@@ -1,0 +1,38 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <AssemblyName>calamitytranslateth</AssemblyName>
+    <RootNamespace>calamitytranslateth</RootNamespace>
+    <LangVersion>latest</LangVersion>
+    <PlatformTarget>x86</PlatformTarget>
+    <Platforms>x86</Platforms>
+    <OutputType>Library</OutputType>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <AssemblyTitle>Calamity Thai Translation</AssemblyTitle>
+    <AssemblyDescription>Thai translation for Calamity Mod</AssemblyDescription>
+    <AssemblyCompany>Qraves</AssemblyCompany>
+    <AssemblyProduct>Calamity Thai Translation</AssemblyProduct>
+    <AssemblyCopyright>Copyright © Qraves 2025</AssemblyCopyright>
+    <AssemblyVersion>0.1.0.0</AssemblyVersion>
+    <FileVersion>0.1.0.0</FileVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="tModLoader.CodeAssist" Version="0.1.5" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="tModLoader">
+      <HintPath>$(tMLPath)/tModLoader.exe</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Localization\**\*.hjson" />
+    <EmbeddedResource Include="*.hjson" />
+  </ItemGroup>
+
+</Project>

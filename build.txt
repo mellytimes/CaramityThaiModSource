@@ -1,0 +1,8 @@
+modReferences = CalamityMod
+sortAfter = CalamityMod
+weakReferences: CalamityMod
+displayName = Calamity Thai
+author = Qraves
+version = 0.5
+hideResources = true
+side = Client
